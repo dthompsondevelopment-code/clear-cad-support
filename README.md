@@ -1,4 +1,4 @@
-# [ClearCAD] — Support
+# ClearCAD — Support
 
 Welcome to the official support page for **ClearCAD**.
 
